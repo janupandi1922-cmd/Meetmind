@@ -1,0 +1,15 @@
+SAMPLE RESUME — DEMO DATA ONLY
+
+Professional Summary
+AI Application Developer with experience designing and developing Generative AI and Agentic AI applications for e-commerce and banking workflows. Focused on scalable AI systems that automate business workflows and improve operational efficiency.
+
+Technical Skills
+Python, FastAPI, Generative AI, Agentic AI, LLM integrations, prompt engineering, RAG pipelines, ChromaDB, FAISS, CrewAI, LangGraph, LangChain, workflow orchestration, REST APIs, human-in-the-loop approval workflows, evaluation pipelines, deployment and monitoring.
+
+Project: E-commerce Operations Assistant
+Designed a multi-agent workflow to support order management, inventory tracking, product catalog validation, shipment monitoring, and customer support. Integrated AI agents with Order Management Systems, Warehouse Management Systems, CRM platforms, and third-party APIs. Added conversation memory, approval workflows, and evaluation pipelines.
+
+Education
+Add your actual education details here.
+
+Note: This is fictional sample content for testing the app. Replace it with your own resume when demonstrating the assignment.

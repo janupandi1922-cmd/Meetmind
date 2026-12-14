@@ -1,0 +1,26 @@
+SAMPLE JOB DESCRIPTION — AI ENGINEER
+
+Role: Generative AI / Agentic AI Engineer
+
+Responsibilities
+- Build and maintain LLM-powered applications and multi-agent workflows.
+- Develop retrieval-augmented generation (RAG) pipelines for enterprise knowledge sources.
+- Integrate vector databases and embedding models.
+- Build Python backend services and REST APIs using FastAPI.
+- Design prompt templates, context management, and evaluation frameworks.
+- Integrate AI applications with enterprise systems and third-party APIs.
+- Implement human-in-the-loop approval workflows, monitoring, and production support.
+- Collaborate with product, engineering, and business stakeholders.
+
+Required Skills
+- Strong Python programming and API development experience.
+- Hands-on experience with LLMs and Generative AI.
+- Experience with RAG, embeddings, and vector databases such as ChromaDB or FAISS.
+- Familiarity with orchestration frameworks such as LangChain, LangGraph, or CrewAI.
+- Understanding of prompt engineering, evaluation, and responsible AI practices.
+- Experience deploying and monitoring backend applications.
+
+Preferred Skills
+- Experience with cloud platforms such as AWS, Azure, or GCP.
+- Experience with Docker, CI/CD, and automated testing.
+- Experience integrating CRM, ERP, or other enterprise platforms.
